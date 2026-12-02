@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Content Slider Block
  * Description: Display your goal to your visitor in bountiful way with content slider block.
- * Version: 3.2.3
+ * Version: 3.2.4
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * Plugin URI: https://bplugins.com/products/content-slider-block/
@@ -23,12 +23,13 @@ if ( function_exists( 'csb_fs' ) ) {
 	csb_fs()->set_basename( true, __FILE__ );
 }else{
 	// Constant
-	define( 'CSB_VERSION', ( defined( 'WP_DEBUG' ) && WP_DEBUG ) ? time() : '3.2.3' );
+	define( 'CSB_VERSION', ( defined( 'WP_DEBUG' ) && WP_DEBUG ) ? time() : '3.2.4' );
 	define( 'CSB_DIR_URL', plugin_dir_url( __FILE__ ) );
 	define( 'CSB_DIR_PATH', plugin_dir_path( __FILE__ ) );
 
 	require_once CSB_DIR_PATH . 'includes/fs-lite.php';
 	require_once CSB_DIR_PATH . 'includes/admin/SubMenu.php';
+	require_once CSB_DIR_PATH . 'includes/admin/Deal.php';
 	require_once CSB_DIR_PATH . 'includes/Sanitizer.php';
 
 	if( !class_exists( 'CSBPlugin' ) ){
@@ -171,16 +172,16 @@ if ( function_exists( 'csb_fs' ) ) {
 
 					$links['help-and-demos'] = sprintf( '<a href="%s" style="%s">%s</a>', $helpDemosLink, 'color:#FF7A00;font-weight:bold', __( 'Help & Demos', 'content-slider-block' ) );
 
-					$isExpired = time() > strtotime( '2026-12-05 23:59:59' );
-					$isPremium = function_exists( 'csb_fs' ) && csb_fs()->can_use_premium_code();
-
-					if ( ! $isExpired && ! $isPremium ) {
-						$bfcmUrl = 'https://bplugins.com/products/content-slider-block/pricing/?utm_source=admin&utm_medium=plugins&utm_campaign=bfcm2026';
+					if ( \CSB\Admin\Deal::isActive() ) {
 						$links['bfcm-deal'] = sprintf(
-							'<a href="%s" style="%s" target="_blank" rel="noopener noreferrer">%s</a>',
-							esc_url( $bfcmUrl ),
+							'<a href="%s" style="%s">%s</a>',
+							esc_url( \CSB\Admin\Deal::url() ),
 							'color: #dc2626; font-weight: 700;',
-							__( 'Upgrade to Pro & Save 45% This BFCM!', 'content-slider-block' )
+							sprintf(
+								/* translators: %s: The discount, e.g. "45%" or "up to 60%". */
+								__( 'Upgrade to Pro & Save %s This BFCM!', 'content-slider-block' ),
+								\CSB\Admin\Deal::offText()
+							)
 						);
 					}
 				}
@@ -257,7 +258,10 @@ if ( function_exists( 'csb_fs' ) ) {
 						'currentUser' => [
 							'name' => wp_get_current_user()->display_name,
 						],
-						'startUrl' => admin_url( 'post-new.php?post_type=page&title=' . rawurlencode( 'Content Slider Block' ) . '&content=' . rawurlencode( '<!-- wp:csb/content-slider-block /-->' ) . '&nonce=' . wp_create_nonce( 'csbCreatePage' ) )
+						'startUrl' => admin_url( 'post-new.php?post_type=page&title=' . rawurlencode( 'Content Slider Block' ) . '&content=' . rawurlencode( '<!-- wp:csb/content-slider-block /-->' ) . '&nonce=' . wp_create_nonce( 'csbCreatePage' ) ),
+						'dealEndTime' => \CSB\Admin\Deal::endTime() * 1000,
+						'dealUrl' => \CSB\Admin\Deal::url(),
+						'dealOffText' => \CSB\Admin\Deal::offText(),
 					] ) ); ?>'
 				></div>
 			<?php }
