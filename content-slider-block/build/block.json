@@ -4,7 +4,7 @@
   "name": "csb/content-slider-block",
   "title": "Content Slider",
   "description": "Display slider in a beautiful way.",
-  "version": "3.2.4",
+  "version": "3.3.0",
   "category": "CSBlock",
   "keywords": [
     "carousel slider",
@@ -46,6 +46,7 @@
               "left": 44.54
             }
           ],
+          "elementPositions": true,
           "title": "Slide Title 1",
           "titleColor": "#fff",
           "description": "This content area describes slider 1 descriptions/details.",
@@ -87,6 +88,7 @@
               "left": 44.54
             }
           ],
+          "elementPositions": true,
           "title": "Slide Title 2",
           "titleColor": "#fff",
           "description": "This content area describes slider 2 descriptions/details.",
@@ -320,14 +322,12 @@
   "editorScript": [
     "file:./index.js",
     "jquery",
-    "jquery-ui-draggable",
-    "wp-api"
+    "jquery-ui-draggable"
   ],
   "editorStyle": "file:./index.css",
   "style": "file:./view.css",
   "render": "file:./render.php",
   "viewScript": [
-    "file:./view.js",
-    "wp-util"
+    "file:./view.js"
   ]
 }

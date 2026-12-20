@@ -30,6 +30,12 @@ if ( ! function_exists( 'csb_fs' ) ) {
 					]
 				]
 			] );
+
+			// When another plugin has loaded the full Freemius SDK, Freemius Lite hands over to it, and
+			// the full SDK would deactivate this plugin when Content Slider Block Pro is activated. Both stay active.
+			if ( method_exists( $csb_fs, 'add_filter' ) ) {
+				$csb_fs->add_filter( 'deactivate_on_activation', '__return_false' );
+			}
 		}
 
 		return $csb_fs;

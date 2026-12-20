@@ -14,7 +14,8 @@ if ( !class_exists( 'CSBSanitizer' ) ) {
 	 */
 	class CSBSanitizer {
 		const ALIGNS = [ 'left', 'center', 'right', 'justify' ];
-		const EFFECTS = [ 'slide', 'fade', 'cube', 'creative', 'coverflow', 'flip', 'cards' ];
+		// Transition effects of this version. A block saved with another effect is rendered with the slide effect.
+		const EFFECTS = [ 'slide', 'fade' ];
 		const LINK_TARGETS = [ '', '_blank' ];
 		const SLIDE_TEXT_KEYS = [ 'title', 'description', 'btnText' ];
 		const POSITION_PATTERN = '/^(top|center|bottom) (left|center|right)$/';
@@ -83,6 +84,16 @@ if ( !class_exists( 'CSBSanitizer' ) ) {
 
 			if ( array_key_exists( 'childPositions', $slide ) ) {
 				$slide['childPositions'] = is_array( $slide['childPositions'] ) ? array_values( array_map( [ __CLASS__, 'childPosition' ], $slide['childPositions'] ) ) : [];
+			}
+
+			// true: childPositions holds one entry per element (title, description, button) instead of one per shown element
+			if ( array_key_exists( 'elementPositions', $slide ) ) {
+				$slide['elementPositions'] = true === $slide['elementPositions'];
+			}
+
+			// true: the content was dragged since the last alignment matrix click (the editor shows no matrix cell)
+			if ( array_key_exists( 'customPosition', $slide ) ) {
+				$slide['customPosition'] = true === $slide['customPosition'];
 			}
 
 			return $slide;

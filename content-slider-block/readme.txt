@@ -3,8 +3,8 @@ Contributors: bplugins, abuhayat, charlescormier, freemius
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, carousel slider, image slider, image carousel, content carousel
 Requires at least: 6.5
-Tested up to: 7.1
-Stable tag: 3.2.4
+Tested up to: 7.2
+Stable tag: 3.3.0
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -38,12 +38,11 @@ The Content Slider Block also puts you in control of content positioning, giving
 
 And with responsive design options, your sliders will look stunning on any device, ensuring a seamless user experience across desktops, tablets, and mobile devices.
 
-But what truly sets the Content Slider Block apart are its advanced features. You can create truly captivating sliders that leave a lasting impression on your audience with
-- options for autoplay settings
-- transition effects
-- and additional effects like cube and coverflow.
+But what truly sets the Content Slider Block apart are its slider options. You can create captivating sliders that leave a lasting impression on your audience with
+- autoplay, loop, touch move and speed options
+- Slide and Fade transition effects
 
-With Pro features like advanced border styles, device-specific controls, and shortcode integration, the possibilities are endless. Whether you're a blogger, marketer, or business owner, the Content Slider Block empowers you to tell your story in a way that resonates with your audience.
+Content Slider Block Pro adds the Creative, Cube, Coverflow, Flip and Cards effects, advanced autoplay options, slide borders, device-specific controls and shortcode integration, so the possibilities are endless. Whether you're a blogger, marketer, or business owner, the Content Slider Block empowers you to tell your story in a way that resonates with your audience.
 
 
 ### Content Slider Block Features
@@ -65,7 +64,7 @@ With Pro features like advanced border styles, device-specific controls, and sho
 
 - Multiple Slider options such as Loop, Touch Move, Slide Speed, Autoplay
 
-- Slide, Fade, and Creative effects for the Slider.
+- Slide and Fade effects for the Slider.
 
 - Show/Hide the Pagination and Navigation and configure their dynamic styles.
 
@@ -92,7 +91,7 @@ With Pro features like advanced border styles, device-specific controls, and sho
 
 - **Sticky:** Sticky option in free mode.
 
-- **Effects:** Explore more effects such as Cube, Coverflow, Flip, and Cards.
+- **Effects:** Explore more effects such as Creative, Cube, Coverflow, Flip, and Cards.
 
 - **Keyboard Control:** Slide with Keyboard control.
 
@@ -132,11 +131,6 @@ With Pro features like advanced border styles, device-specific controls, and sho
 
 
 #### - Did you like this plugin? Dislike it? Have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
-
-
-### Check out the Parent Plugin of this plugin-
-
-[**B Blocks**](https://bblockswp.com) – A blocks collection and page building tool for Gutenberg.
 
 
 ### Check out our other WordPress Plugins-
@@ -204,6 +198,19 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 3.3.0 - 20 Dec 2026 =
+* **New:** Settings page with Load Google Fonts and Delete data on uninstall, both off by default.
+* **Security:** Updated Swiper to 14.5.0 (CVE-2026-27212).
+* **Security:** Hardened the admin and create-page links.
+* **Improvement:** All settings live in one option and move over automatically.
+* **Improvement:** The dashboard loads nothing from other sites.
+* **Improvement:** The free and Pro plugins can stay active together.
+* **Improvement:** Removed the Pro placeholder panels, sale banner and B Blocks promotion.
+* **Fix:** Content Position and dragging work again; aligned content stays centred without overlaps.
+* **Fix:** Arrows and pagination keep their styles in older browsers.
+* **Fix:** Uninstall deletes data only when that setting is on.
+* **Update:** Tested up to WordPress 7.2 and Freemius Lite SDK 2.3.2.
 
 = 3.2.4 - 02 Dec 2026 =
 * **Improvement:** Admin dashboard and plugin page links updated.
@@ -311,8 +318,62 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Source Code ==
 
-You can find the source code, report bugs, and contribute to the development of this plugin on our GitHub repository:
-[**Content Slider Block on GitHub**](https://github.com/bPlugins/content-slider-block-wp)
+The JavaScript and CSS in the `build` folder are compiled. Their human-readable source (the `src` folder) and the build tools (`package.json`, `webpack.config.js` and `babel.config.js`) are public on GitHub:
+
+* **Plugin source code:** [https://github.com/bPlugins/content-slider-block-wp](https://github.com/bPlugins/content-slider-block-wp)
+* **Source of each release:** every release from 3.3.0 on has a [tag](https://github.com/bPlugins/content-slider-block-wp/tags) named after its version number. The tag that matches the Stable tag above holds the exact source of this version.
+* **Shared components that `src` imports:** [github.com/bPlugins/bpl-tools](https://github.com/bPlugins/bpl-tools), version [3.0.0](https://github.com/bPlugins/bpl-tools/tree/v3.0.0)
+* **Usage-tracking opt-in (`vendor/freemius-lite`):** the Freemius Lite SDK, [github.com/bPlugins/freemius-lite-sdk](https://github.com/bPlugins/freemius-lite-sdk), version [2.3.2](https://github.com/bPlugins/freemius-lite-sdk/tree/v2.3.2). Its `src` folder holds the source of `vendor/freemius-lite/build`.
+
+To build it yourself, with Node.js 20.19 or later:
+
+1. Download or clone both repositories above, at the tag of this version for the plugin and the named version for `bpl-tools`, and put the `content-slider-block` and `bpl-tools` folders side by side in the same parent folder.
+2. In `bpl-tools`, run `npm install --legacy-peer-deps`.
+3. In `content-slider-block`, run `npm install`, then `npm run build`.
+4. The compiled files are written to `build`.
+
+You can also report bugs and contribute on GitHub.
+
+
+== External services ==
+
+This plugin can connect to the services below. Each one is contacted only after the action described for it, and none of them is contacted when the plugin is simply installed and active.
+
+= Usage tracking (Freemius Lite: wp.freemius.com and api.bplugins.com) =
+Optional and off by default. After activation an administrator sees an opt-in screen; nothing about your site is sent if they click **Skip**. They can opt out later from the plugin's row on the Plugins screen.
+
+* **When:** Only after an administrator clicks **Allow & Continue** on the opt-in screen. Their browser then sends the opt-in to wp.freemius.com. From then on your web server contacts api.bplugins.com (which passes it on to Freemius, the service bPlugins sells the Pro plugin through): once right after the opt-in, to load the Freemius account that was just created; each time the plugin is activated or deactivated; and when an administrator changes the tracking permissions or opts out from the plugin's row on the Plugins screen.
+* **Data sent:** With the opt-in: the administrator's first and last name and email address, the site's name, site address and admin address, the WordPress, PHP, plugin and SDK versions, an anonymous ID for the site, and whether they allowed marketing emails. Right after the opt-in: the Freemius user ID and its access keys; the account details that come back are stored in the site's database. With each activation: the site address, name and language, the WordPress, PHP, plugin and SDK versions, and the anonymous ID. With each deactivation: the anonymous ID, the site address and the SDK version. With a permissions change or opt-out: the new choices, the site address and the SDK version. Each activation, deactivation, permissions change and opt-out also carries the site's Freemius install ID and its access keys, which identify the site to the service.
+* **Opt-in screen:** it uses only images bundled with the plugin, so opening it contacts no other site.
+* **Terms of service:** https://bplugins.com/terms-of-service/ and https://freemius.com/terms/
+* **Privacy policy:** https://bplugins.com/privacy-policy/ and https://freemius.com/privacy/
+
+= Google Fonts (fonts.googleapis.com and fonts.gstatic.com) =
+Off by default. Fonts load from Google only after an administrator turns on **Load Google Fonts** on the Settings page of the plugin's dashboard (Tools > Content Slider > Settings), and only for a slider that has a font chosen in its title, description or button Typography settings. While it is off, nothing is requested from Google and a chosen font shows only if your theme or the visitor's device has it.
+
+* **When:** Only while Load Google Fonts is on, when a page that shows such a slider is opened, in the block editor and on your site.
+* **Data sent:** The browser of the person viewing the page requests the font stylesheet and font files from Google, which receives the font name, their IP address, and their browser details (user agent and referring page).
+* **Terms of service:** https://policies.google.com/terms
+* **Privacy policy:** https://policies.google.com/privacy
+
+= Freemius checkout (checkout.freemius.com) =
+Processes the purchase when you buy the Pro plugin. The buy buttons on the **Pricing** and **Feature Comparison** pages of the plugin's dashboard (Tools > Content Slider, administrators only) open the checkout in a new browser tab. The plugin loads no Freemius script for this, and the plan details on those pages are bundled with the plugin, so opening them contacts no other site.
+
+* **When:** Only when an administrator clicks a buy button.
+* **Data sent:** The plan and number of sites chosen, and what is typed into the checkout (such as name, email address and payment details), which goes directly to Freemius. The browser opens the checkout, so Freemius also receives the IP address and browser details.
+* **Terms of service:** https://freemius.com/terms/
+* **Privacy policy:** https://freemius.com/privacy/
+
+= Demo site (csb.bplugins.com) =
+The **Demos** page of the plugin's dashboard links to demo sliders. The dashboard itself loads nothing from the demo site; a demo opens on the demo site in a new browser tab.
+
+* **When:** Only when an administrator clicks a demo.
+* **Data sent:** The browser opens the demo page, so the demo site receives the IP address and browser details. Nothing from your site is sent.
+* **Terms of service:** https://bplugins.com/terms-of-service/
+* **Privacy policy:** https://bplugins.com/privacy-policy/
+
+= Your images =
+A slide's background image is the image you choose. If you enter the address of an image on another site instead of picking it from your Media Library, the browser of everyone who views the slider, in the editor and on your site, loads the image from that site, which receives their IP address and browser details.
 
 
 == Third-Party Libraries ==
@@ -323,17 +384,35 @@ This plugin bundles the following third-party JavaScript/PHP libraries.
 * **Source:** https://swiperjs.com/
 * **GitHub:** https://github.com/nolimits4web/swiper
 * **License:** MIT – [https://github.com/nolimits4web/swiper/blob/master/LICENSE](https://github.com/nolimits4web/swiper/blob/master/LICENSE)
-* **Purpose:** Modern touch slider used for Slider and News Ticker components.
+* **Purpose:** Touch slider that powers the slider on the front end and in the editor.
+
+= React Router =
+* **Version:** react-router-dom 7.18.7
+* **GitHub:** https://github.com/remix-run/react-router
+* **License:** MIT – [https://github.com/remix-run/react-router/blob/main/LICENSE.md](https://github.com/remix-run/react-router/blob/main/LICENSE.md)
+* **Purpose:** Routes between the tabs of the plugin's admin dashboard.
+
+= Immer =
+* **Version:** 11.2.14
+* **GitHub:** https://github.com/immerjs/immer
+* **License:** MIT – [https://github.com/immerjs/immer/blob/main/LICENSE](https://github.com/immerjs/immer/blob/main/LICENSE)
+* **Purpose:** Immutable updates of the slide settings in the block editor.
+
+= dnd-kit =
+* **Version:** @dnd-kit/core 6.3.1, @dnd-kit/sortable 10.0.0, @dnd-kit/utilities 3.2.2
+* **GitHub:** https://github.com/clauderic/dnd-kit
+* **License:** MIT – [https://github.com/clauderic/dnd-kit/blob/master/LICENSE](https://github.com/clauderic/dnd-kit/blob/master/LICENSE)
+* **Purpose:** Drag-and-drop list of slides in the block editor (through bpl-tools).
 
 = Freemius Lite SDK =
 * **Source:** [https://bplugins.com/](https://bplugins.com/)
 * **GitHub:** [https://github.com/bPlugins/freemius-lite-sdk](https://github.com/bPlugins/freemius-lite-sdk)
 * **License:** GPL-2.0-or-later – [https://www.gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html)
 * **Purpose:** Provides an opt-in consent form for usage tracking and analytics to help improve the plugin. No data is sent before explicit user consent.
-* **External Services:** Communicates with `api.bplugins.com` (activation events) and `wp.freemius.com` (opt-in processing) only after user opt-in. See [bPlugins Privacy Policy](https://bplugins.com/privacy-policy/) and [Freemius Privacy Policy](https://freemius.com/privacy/).
+* **External Services:** Only after the administrator opts in. See the Usage tracking entry under External services.
 
 = bpl-tools =
 * Source / GitHub: https://github.com/bPlugins/bpl-tools
 * License: GPL-2.0-or-later – https://www.gnu.org/licenses/gpl-2.0.html
 * Purpose: Shared utility library providing admin dashboard components and common Gutenberg editor controls.
-* External Services: The library may connect to bPlugins, WordPress.org, and Freemius services for product data and checkout functionality. See full details: https://github.com/bPlugins/bpl-tools#external-requests--why-they-are-made
+* External Services: None of its own in this plugin. The Freemius checkout it links to is described under External services.

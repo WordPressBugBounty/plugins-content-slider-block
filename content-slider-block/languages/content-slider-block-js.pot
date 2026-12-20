@@ -4,351 +4,6 @@ msgstr ""
 "X-Generator: babel-plugin-makepot\n"
 
 #: build/index.js:1
-msgid "Dismiss BFCM offer"
-msgstr ""
-
-#: build/index.js:1
-msgid "Dismiss"
-msgstr ""
-
-#: build/index.js:1
-msgid "Save 45%"
-msgstr ""
-
-#: build/index.js:1
-msgid "Unlock PRO Features →"
-msgstr ""
-
-#: build/index.js:1
-msgid "Upgrade to %s Pro"
-msgstr ""
-
-#: build/index.js:1
-msgid "Upgrade to Pro"
-msgstr ""
-
-#: build/index.js:1
-msgid "Monthly"
-msgstr ""
-
-#: build/index.js:1
-msgid "Yearly"
-msgstr ""
-
-#: build/index.js:1
-msgid "Lifetime"
-msgstr ""
-
-#: build/index.js:1
-msgid "per month"
-msgstr ""
-
-#: build/index.js:1
-msgid "per year"
-msgstr ""
-
-#: build/index.js:1
-msgid "one time"
-msgstr ""
-
-#: build/index.js:1
-msgid "Billed monthly"
-msgstr ""
-
-#: build/index.js:1
-msgid "Billed yearly"
-msgstr ""
-
-#: build/index.js:1
-msgid "One time payment"
-msgstr ""
-
-#: build/index.js:1
-#. %s: Plugin name.
-msgid "%s Pro"
-msgstr ""
-
-#: build/index.js:1
-#. %d: Discount percentage.
-msgid "%d%% OFF"
-msgstr ""
-
-#: build/index.js:1
-#. %d: Discount percentage.
-msgid "Up to %d%% off"
-msgstr ""
-
-#: build/index.js:1
-#. %d: Discount percentage.
-msgid "%d%% off"
-msgstr ""
-
-#: build/index.js:1
-#. %d: Discount percentage.
-msgid "Up to %d%% Off"
-msgstr ""
-
-#: build/index.js:1
-#. %d: Discount percentage.
-msgid "%d%% Off"
-msgstr ""
-
-#: build/index.js:1
-msgid ""
-"You are on the free version. Upgrade at our lowest price of the year and "
-"unlock every Pro feature."
-msgstr ""
-
-#: build/index.js:1
-msgid "Every Pro plan"
-msgstr ""
-
-#: build/index.js:1
-#. 1: Lifetime discount percentage, 2: Discount percentage on the other billing cycles.
-msgid "%1$d%% off lifetime, %2$d%% off yearly and monthly"
-msgstr ""
-
-#: build/index.js:1
-msgid "Coupon code"
-msgstr ""
-
-#: build/index.js:1
-msgid "Applied automatically at checkout"
-msgstr ""
-
-#: build/index.js:1
-msgid "Works on every bPlugins plugin"
-msgstr ""
-
-#: build/index.js:1
-#. %s: Last day of the sale.
-msgid "Ends %s"
-msgstr ""
-
-#: build/index.js:1
-msgid "Our biggest discount of the year"
-msgstr ""
-
-#: build/index.js:1
-msgid "Days"
-msgstr ""
-
-#: build/index.js:1
-msgid "Hours"
-msgstr ""
-
-#: build/index.js:1
-msgid "Mins"
-msgstr ""
-
-#: build/index.js:1
-msgid "Secs"
-msgstr ""
-
-#: build/index.js:1
-msgid "Help & Demos"
-msgstr ""
-
-#: build/index.js:1
-msgid "Get Support"
-msgstr ""
-
-#: build/index.js:1
-msgid "This sale has ended"
-msgstr ""
-
-#: build/index.js:1
-msgid ""
-"The discount is no longer available, but you can still upgrade at the "
-"regular price."
-msgstr ""
-
-#: build/index.js:1
-msgid "View Pricing"
-msgstr ""
-
-#: build/index.js:1
-msgid "Claim My Deal"
-msgstr ""
-
-#: build/index.js:1
-msgid "Compare Plans"
-msgstr ""
-
-#: build/index.js:1
-msgid "Save up to"
-msgstr ""
-
-#: build/index.js:1
-msgid "Save"
-msgstr ""
-
-#: build/index.js:1
-msgid "off"
-msgstr ""
-
-#: build/index.js:1
-msgid "Live Now"
-msgstr ""
-
-#: build/index.js:1
-msgid "Best Value Deal"
-msgstr ""
-
-#: build/index.js:1
-msgid "Included"
-msgstr ""
-
-#: build/index.js:1
-msgid "Regular price"
-msgstr ""
-
-#: build/index.js:1
-#. %d: Discount percentage.
-msgid "%d%% Savings"
-msgstr ""
-
-#: build/index.js:1
-#. %s: Amount saved.
-msgid "You save $%s"
-msgstr ""
-
-#: build/index.js:1
-msgid "Limited time offer"
-msgstr ""
-
-#: build/index.js:1
-#. %s: Last day of the sale.
-msgid "Sale ends %s"
-msgstr ""
-
-#: build/index.js:1
-#. %s: Plan name, e.g. Unlimited Sites.
-msgid "Get Pro for %s"
-msgstr ""
-
-#: build/index.js:1
-msgid "Deal ends in"
-msgstr ""
-
-#: build/index.js:1
-#. 1: Days, 2: Hours, 3: Minutes left.
-msgid "%1$dd %2$dh %3$dm"
-msgstr ""
-
-#: build/index.js:1
-msgid "Secure checkout by Freemius"
-msgstr ""
-
-#: build/index.js:1
-#. %s: Plugin name with Pro.
-msgid "What You Unlock with %s"
-msgstr ""
-
-#: build/index.js:1
-msgid "Your site runs on the free version today. Here is what Pro adds."
-msgstr ""
-
-#: build/index.js:1
-msgid "Feature"
-msgstr ""
-
-#: build/index.js:1
-msgid "Free"
-msgstr ""
-
-#: build/index.js:1
-msgid "Pro"
-msgstr ""
-
-#: build/index.js:1
-msgid "No"
-msgstr ""
-
-#: build/index.js:1
-msgid "Yes"
-msgstr ""
-
-#: build/index.js:1
-msgid "Hide the features Free already has"
-msgstr ""
-
-#: build/index.js:1
-#. %d: Number of features in the free version.
-msgid "Show %d feature Free already has"
-msgid_plural "Show %d features Free already has"
-msgstr[0] ""
-msgstr[1] ""
-
-#: build/index.js:1
-#. %s: Plugin name with Pro.
-msgid "Sale Prices on Every %s Plan"
-msgstr ""
-
-#: build/index.js:1
-msgid "Same Pro features on every plan. Choose how many sites you need."
-msgstr ""
-
-#: build/index.js:1
-msgid "Billing cycle"
-msgstr ""
-
-#: build/index.js:1
-msgid "Unlimited Sites"
-msgstr ""
-
-#: build/index.js:1
-msgid "Loading the latest pricing…"
-msgstr ""
-
-#: build/index.js:1
-msgid "Prices could not be loaded right now."
-msgstr ""
-
-#: build/index.js:1
-msgid "View Sale Prices"
-msgstr ""
-
-#: build/index.js:1
-msgid "Best Value"
-msgstr ""
-
-#: build/index.js:1
-#. %d: Number of sites.
-msgid "%d Site"
-msgid_plural "%d Sites"
-msgstr[0] ""
-msgstr[1] ""
-
-#: build/index.js:1
-msgid "Buy Now"
-msgstr ""
-
-#: build/index.js:1
-msgid "Not sure which plan fits?"
-msgstr ""
-
-#: build/index.js:1
-msgid "Ask our support team"
-msgstr ""
-
-#: build/index.js:1
-msgid "For agencies and client work"
-msgstr ""
-
-#: build/index.js:1
-msgid "For a single website"
-msgstr ""
-
-#: build/index.js:1
-msgid "For freelancers and small teams"
-msgstr ""
-
-#: build/index.js:1
-msgid "Black Friday · Cyber Monday"
-msgstr ""
-
-#: build/index.js:1
 #. 1: Number of demos, 2: Demo category name.
 msgid "<strong>%1$d</strong> demo in %2$s"
 msgid_plural "<strong>%1$d</strong> demos in %2$s"
@@ -379,9 +34,7 @@ msgid "See the %s in action"
 msgstr ""
 
 #: build/index.js:1
-msgid ""
-"Browse ready-made demos - click any card to open a live, interactive "
-"preview."
+msgid "Browse ready-made demos - click any card to open the live demo in a new tab."
 msgstr ""
 
 #: build/index.js:1
@@ -405,37 +58,7 @@ msgid "Try a different search or category."
 msgstr ""
 
 #: build/index.js:1
-msgid "Preview"
-msgstr ""
-
-#: build/index.js:1
-#. 1: Current demo position, 2: Total number of demos.
-msgid "%1$d of %2$d"
-msgstr ""
-
-#: build/index.js:1
-msgid "Open in new tab"
-msgstr ""
-
-#: build/index.js:1
-msgid "Close demo"
-msgstr ""
-
-#: build/index.js:1
-msgid "Previous demo"
-msgstr ""
-
-#: build/index.js:1
-msgid "Loading demo…"
-msgstr ""
-
-#: build/index.js:1
-#. %s: Demo title.
-msgid "%s demo"
-msgstr ""
-
-#: build/index.js:1
-msgid "Next demo"
+msgid "Open demo"
 msgstr ""
 
 #: build/index.js:1
@@ -446,29 +69,11 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: build/index.js:1
-msgid "Compare"
-msgstr ""
-
-#: build/index.js:1
-msgid "Free vs Pro at a glance"
-msgstr ""
-
-#: build/index.js:1
-msgid "Ready to unlock everything?"
-msgstr ""
-
-#: build/index.js:1
-msgid ""
-"Upgrade to Pro and get every feature, future updates, and priority support "
-"— backed by a 14 days money-back guarantee."
-msgstr ""
-
-#: build/index.js:1
 msgid "Get Pro now →"
 msgstr ""
 
 #: build/index.js:1
-msgid "See exactly what unlocks when you upgrade."
+msgid "See what Pro adds to the free plugin."
 msgstr ""
 
 #: build/index.js:1
@@ -516,6 +121,18 @@ msgid "Clear filter"
 msgstr ""
 
 #: build/index.js:1
+msgid "Feature"
+msgstr ""
+
+#: build/index.js:1
+msgid "Free"
+msgstr ""
+
+#: build/index.js:1
+msgid "Pro"
+msgstr ""
+
+#: build/index.js:1
 msgid "No features match your search."
 msgstr ""
 
@@ -524,7 +141,15 @@ msgid "Pro only"
 msgstr ""
 
 #: build/index.js:1
+msgid "Included"
+msgstr ""
+
+#: build/index.js:1
 msgid "Not included"
+msgstr ""
+
+#: build/index.js:1
+msgid "Monthly"
 msgstr ""
 
 #: build/index.js:1
@@ -532,7 +157,15 @@ msgid "/mo · billed monthly"
 msgstr ""
 
 #: build/index.js:1
+msgid "Yearly"
+msgstr ""
+
+#: build/index.js:1
 msgid "/yr · billed yearly"
+msgstr ""
+
+#: build/index.js:1
+msgid "Lifetime"
 msgstr ""
 
 #: build/index.js:1
@@ -540,7 +173,21 @@ msgid "one-time"
 msgstr ""
 
 #: build/index.js:1
-msgid "Loading feature comparison…"
+msgid "Compare"
+msgstr ""
+
+#: build/index.js:1
+msgid "Free vs Pro at a glance"
+msgstr ""
+
+#: build/index.js:1
+msgid "Want the Pro features?"
+msgstr ""
+
+#: build/index.js:1
+msgid ""
+"Upgrade to Pro and get every feature, future updates, and priority support "
+"— backed by a 14 days money-back guarantee."
 msgstr ""
 
 #: build/index.js:1
@@ -560,35 +207,71 @@ msgid "Upgrade Pro"
 msgstr ""
 
 #: build/index.js:1
-msgid "Activated"
+msgid ""
+"Lottie Player lets you embed any type of LottieFiles animations into "
+"WordPress Gutenberg blocks. Enhances your website with dynamic motion "
+"graphics."
 msgstr ""
 
 #: build/index.js:1
-msgid "Activate"
+msgid ""
+"bBlocks enhances the Gutenberg editor with over 60 custom blocks for "
+"layout, content, and design, turning it into a powerful WordPress page "
+"builder."
 msgstr ""
 
 #: build/index.js:1
-msgid "Activating…"
+msgid ""
+"WooCommerce 3D product viewer and 3D model viewer with free AR. Rotate, "
+"zoom, place in room. GLB, glTF, OBJ, STL. Block, Elementor, shortcode."
 msgstr ""
 
 #: build/index.js:1
-msgid "Installing…"
+msgid ""
+"Responsive HTML5 video player for WordPress. Embed MP4, WebM, OGG, YouTube "
+"& Vimeo with shortcodes or blocks – customizable, fast, SEO-friendly."
 msgstr ""
 
 #: build/index.js:1
-msgid "Failed"
+msgid ""
+"Embed PDF files in WordPress with a responsive PDF viewer, flipbook, "
+"shortcode and Gutenberg block, plus print, download and view analytics."
 msgstr ""
 
 #: build/index.js:1
-msgid "Install & Activate"
+msgid ""
+"Advanced Post Block lets you add dynamic post grids, lists, sliders, and "
+"tickers. Filter content by category, tag, author, or custom post type."
 msgstr ""
 
 #: build/index.js:1
-msgid "Active"
+msgid ""
+"Maximize your WordPress site's potential with our versatile HTML5 Audio "
+"Player plugin. Seamlessly play .mp3, .wav, .ogg, and more audio files."
 msgstr ""
 
 #: build/index.js:1
-msgid "Fetching plugins from the WordPress directory…"
+msgid ""
+"Advance Custom HTML lets you write and display HTML, CSS, PHP, and other "
+"code snippets on WordPress with live preview and syntax highlighting."
+msgstr ""
+
+#: build/index.js:1
+msgid ""
+"Embed PDF, Word, Excel & PowerPoint in WordPress. PDF viewer, 3D flipbook "
+"and document library with Gutenberg block & Elementor widget."
+msgstr ""
+
+#: build/index.js:1
+msgid ""
+"Create responsive image and content carousels in Gutenberg. Captions, "
+"autoplay, effects, navigation – build elegant sliders with no code."
+msgstr ""
+
+#: build/index.js:1
+msgid ""
+"Responsive sliders from images, posts, WooCommerce, videos, feeds or blocks "
+"— 50+ templates and AI styling. Block editor & shortcode."
 msgstr ""
 
 #: build/index.js:1
@@ -601,8 +284,8 @@ msgstr ""
 
 #: build/index.js:1
 msgid ""
-"Hand-crafted WordPress plugins built with the same care and quality. "
-"Install any of them with a single click."
+"Hand-crafted WordPress plugins built with the same care and quality. Each "
+"one opens on WordPress's own install screen."
 msgstr ""
 
 #: build/index.js:1
@@ -653,11 +336,20 @@ msgid "%s out of 5"
 msgstr ""
 
 #: build/index.js:1
-msgid "Video"
+msgid "Activate in Plugins"
 msgstr ""
 
 #: build/index.js:1
-msgid "Your browser does not support the video tag."
+msgid "View & Install"
+msgstr ""
+
+#: build/index.js:1
+#. %s: Number of active installations, e.g. 20k.
+msgid "%s+ active installs"
+msgstr ""
+
+#: build/index.js:1
+msgid "Active"
 msgstr ""
 
 #: build/index.js:1
@@ -730,7 +422,7 @@ msgstr ""
 
 #: build/index.js:1
 msgid ""
-"Yes — you can upgrade any time from your account. We prorate the difference "
+"Yes - you can upgrade any time from your account. We prorate the difference "
 "automatically."
 msgstr ""
 
@@ -766,8 +458,19 @@ msgid ""
 msgstr ""
 
 #: build/index.js:1
+msgid "Unlimited Sites"
+msgstr ""
+
+#: build/index.js:1
 msgid "Single Site"
 msgstr ""
+
+#: build/index.js:1
+#. %d: Number of sites.
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] ""
+msgstr[1] ""
 
 #: build/index.js:1
 msgid "For agencies & enterprise"
@@ -824,6 +527,151 @@ msgid "/yr"
 msgstr ""
 
 #: build/index.js:1
+msgid "Danger Zone"
+msgstr ""
+
+#: build/index.js:1
+msgid "Delete plugin data on uninstall"
+msgstr ""
+
+#: build/index.js:1
+#. %s: Plugin name.
+msgid ""
+"When enabled, every piece of %s data is wiped from your database the moment "
+"the plugin is uninstalled."
+msgstr ""
+
+#: build/index.js:1
+msgid "What will be permanently deleted:"
+msgstr ""
+
+#: build/index.js:1
+msgid ""
+"This action cannot be undone. Deactivating the plugin alone is "
+"non-destructive — your data is only deleted when you also click \"Delete\" "
+"on the plugins screen."
+msgstr ""
+
+#: build/index.js:1
+msgid "Toggle data deletion on uninstall"
+msgstr ""
+
+#: build/index.js:1
+msgid "Deletion is ON"
+msgstr ""
+
+#: build/index.js:1
+msgid "Deletion is OFF"
+msgstr ""
+
+#: build/index.js:1
+msgid "Data will be removed on uninstall"
+msgstr ""
+
+#: build/index.js:1
+msgid "Data will be preserved on uninstall"
+msgstr ""
+
+#: build/index.js:1
+msgid "Saving…"
+msgstr ""
+
+#: build/index.js:1
+msgid "Dismiss"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable data deletion on uninstall?"
+msgstr ""
+
+#: build/index.js:1
+msgid "Close"
+msgstr ""
+
+#: build/index.js:1
+msgid ""
+"Switching this on means that the next time this plugin is uninstalled, all "
+"data, configurations, and settings will be permanently removed from your "
+"database."
+msgstr ""
+
+#: build/index.js:1
+msgid ""
+"There is no recovery once data is deleted. Make sure you have a recent "
+"backup."
+msgstr ""
+
+#: build/index.js:1
+#. Keep <code>DELETE</code> untranslated, the user has to type that exact word.
+msgid "Type <code>DELETE</code> to confirm"
+msgstr ""
+
+#: build/index.js:1
+msgid "Cancel"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable deletion"
+msgstr ""
+
+#: build/index.js:1
+msgid "Failed to save setting."
+msgstr ""
+
+#: build/index.js:1
+msgid "All plugin posts and custom post types"
+msgstr ""
+
+#: build/index.js:1
+msgid "Plugin settings and options"
+msgstr ""
+
+#: build/index.js:1
+msgid "Layout configuration and meta data"
+msgstr ""
+
+#: build/index.js:1
+msgid "Taxonomy terms and associations"
+msgstr ""
+
+#: build/index.js:1
+msgid "All tracking and analytics data"
+msgstr ""
+
+#: build/index.js:1
+msgid "Settings"
+msgstr ""
+
+#: build/index.js:1
+msgid "Manage plugin preferences"
+msgstr ""
+
+#: build/index.js:1
+#. %s: Plugin name.
+msgid ""
+"Control how %s behaves on your site. Destructive options live in their own "
+"clearly-marked zone."
+msgstr ""
+
+#: build/index.js:1
+msgid "Data deletion is enabled"
+msgstr ""
+
+#: build/index.js:1
+msgid "Your data is protected"
+msgstr ""
+
+#: build/index.js:1
+msgid "All plugin data will be permanently removed if the plugin is uninstalled."
+msgstr ""
+
+#: build/index.js:1
+msgid ""
+"Even if you deactivate or uninstall the plugin, your settings and data stay "
+"intact."
+msgstr ""
+
+#: build/index.js:1
 msgid "Release Notes(Changelog)..."
 msgstr ""
 
@@ -856,6 +704,10 @@ msgstr ""
 
 #: build/index.js:1
 msgid "Read Documentation →"
+msgstr ""
+
+#: build/index.js:1
+msgid "Watch Tutorial (opens in a new tab)"
 msgstr ""
 
 #: build/index.js:1
@@ -921,24 +773,7 @@ msgid "View Demos"
 msgstr ""
 
 #: build/index.js:1
-msgid "Close video"
-msgstr ""
-
-#: build/index.js:1
-#. %s: Plugin name.
-msgid "%s walkthrough"
-msgstr ""
-
-#: build/index.js:1
 msgid "Plugin active"
-msgstr ""
-
-#: build/index.js:1
-msgid "Pro Plan"
-msgstr ""
-
-#: build/index.js:1
-msgid "Free Plan"
 msgstr ""
 
 #: build/index.js:1
@@ -952,7 +787,7 @@ msgid "Hi <strong>%s</strong>,"
 msgstr ""
 
 #: build/index.js:1
-msgid "Play product walkthrough"
+msgid "Watch the quick start video (opens in a new tab)"
 msgstr ""
 
 #: build/index.js:1
@@ -960,17 +795,11 @@ msgid "Watch quick start · 2 min"
 msgstr ""
 
 #: build/index.js:1
-#. %s: Plugin name.
-msgid "Go %s Pro & Unlock More!"
+msgid "Free Plan"
 msgstr ""
 
 #: build/index.js:1
-msgid "View Pricing Plan"
-msgstr ""
-
-#: build/index.js:1
-#. %s: Plugin name.
-msgid "%s Pro features"
+msgid "Upgrade to Pro"
 msgstr ""
 
 #: build/index.js:1
@@ -1126,6 +955,10 @@ msgstr ""
 
 #: build/index.js:1
 msgid "Image"
+msgstr ""
+
+#: build/index.js:1
+msgid "Video"
 msgstr ""
 
 #: build/index.js:1
@@ -1630,6 +1463,34 @@ msgid "Drag and drop to sort"
 msgstr ""
 
 #: build/index.js:1
+msgid "Google Fonts are off."
+msgstr ""
+
+#: build/index.js:1
+msgid "This font shows only if your theme or the visitor's device has it."
+msgstr ""
+
+#: build/index.js:1
+msgid "Turn on Google Fonts"
+msgstr ""
+
+#: build/index.js:1
+msgid "Ask an administrator to turn on Google Fonts."
+msgstr ""
+
+#: build/index.js:1
+msgid "Load Google Font"
+msgstr ""
+
+#: build/index.js:1
+msgid "Weight:"
+msgstr ""
+
+#: build/index.js:1
+msgid "Font Size:"
+msgstr ""
+
+#: build/index.js:1
 msgid "Font Style:"
 msgstr ""
 
@@ -1659,18 +1520,6 @@ msgstr ""
 
 #: build/index.js:1
 msgid "Search Font"
-msgstr ""
-
-#: build/index.js:1
-msgid "Load Google Font"
-msgstr ""
-
-#: build/index.js:1
-msgid "Weight:"
-msgstr ""
-
-#: build/index.js:1
-msgid "Font Size:"
 msgstr ""
 
 #: build/index.js:1
@@ -1707,149 +1556,6 @@ msgstr ""
 
 #: build/index.js:1
 msgid "Need more block like this? Checkout the bundle ➡ <a>bBlocks</a>"
-msgstr ""
-
-#: build/index.js:1
-msgid "Upgrade to PRO"
-msgstr ""
-
-#: build/index.js:1
-msgid "Explore new features in Pro"
-msgstr ""
-
-#: build/index.js:1
-msgid "To unlock those features! Upgrade to Pro"
-msgstr ""
-
-#: build/index.js:1
-msgid "Upgrade Now"
-msgstr ""
-
-#: build/index.js:1
-msgid "Stuck!! Get Support"
-msgstr ""
-
-#: build/index.js:1
-msgid "If you are facing any issues, please contact us."
-msgstr ""
-
-#: build/index.js:1
-msgid "Recommended"
-msgstr ""
-
-#: build/index.js:1
-msgid "Go for Pro Plan"
-msgstr ""
-
-#: build/index.js:1
-msgid "Remove barriers and unlock premium features."
-msgstr ""
-
-#: build/index.js:1
-msgid "Get Pro Access"
-msgstr ""
-
-#: build/index.js:1
-msgid "Copied Successfully!"
-msgstr ""
-
-#: build/index.js:1
-msgid "Copy the shortcode and use it anywhere."
-msgstr ""
-
-#: build/index.js:1
-msgid "Copy To Clipboard"
-msgstr ""
-
-#: build/index.js:1
-msgid "Get Pro"
-msgstr ""
-
-#: build/index.js:1
-msgid "Premium Deal"
-msgstr ""
-
-#: build/index.js:1
-msgid "Go Professional"
-msgstr ""
-
-#: build/index.js:1
-msgid "Power Up The Site"
-msgstr ""
-
-#: build/index.js:1
-msgid "Get access to premium features and enhance your website."
-msgstr ""
-
-#: build/index.js:1
-msgid "Unlock Now"
-msgstr ""
-
-#: build/index.js:1
-msgid "RECOMMENDED"
-msgstr ""
-
-#: build/index.js:1
-msgid "Premium Plan"
-msgstr ""
-
-#: build/index.js:1
-msgid "Use every premium features."
-msgstr ""
-
-#: build/index.js:1
-msgid "Go Premium"
-msgstr ""
-
-#: build/index.js:1
-msgid "PRO SUBSCRIPTION"
-msgstr ""
-
-#: build/index.js:1
-msgid "Unlock More with Plugin Pro!"
-msgstr ""
-
-#: build/index.js:1
-msgid ""
-"The free features of Plugin do a lot-still, without PRO, you're holding "
-"yourself back from getting more."
-msgstr ""
-
-#: build/index.js:1
-msgid "Gain full access to all pro campaigns"
-msgstr ""
-
-#: build/index.js:1
-msgid "Create unlimited discount offers"
-msgstr ""
-
-#: build/index.js:1
-msgid "No campaign feature restrictions"
-msgstr ""
-
-#: build/index.js:1
-msgid "Fast support guaranteed"
-msgstr ""
-
-#: build/index.js:1
-msgid "Access New Pro features at launch"
-msgstr ""
-
-#: build/index.js:1
-msgid "Fluid experience ensured"
-msgstr ""
-
-#: build/index.js:1
-msgid "With PRO, You’ll Get:"
-msgstr ""
-
-#: build/index.js:1
-msgid "Close modal"
-msgstr ""
-
-#: build/index.js:1
-#. %s: Option label.
-msgid "%s - Pro"
 msgstr ""
 
 #: build/index.js:1
@@ -2057,7 +1763,9 @@ msgid "Content Position"
 msgstr ""
 
 #: build/index.js:1
-msgid "You can also change the content position by dragging element."
+msgid ""
+"You can also drag the title, description and button in the Desktop preview. "
+"On tablets and phones the content follows this alignment."
 msgstr ""
 
 #: build/index.js:1
@@ -2113,39 +1821,39 @@ msgid "Unlock border styling options with Premium version."
 msgstr ""
 
 #: build/index.js:1
-msgid "Basic Options"
+msgid "Center left"
 msgstr ""
 
 #: build/index.js:1
-msgid "Enable Loop"
+msgid "Center"
 msgstr ""
 
 #: build/index.js:1
-msgid "Enable Touch Move"
+msgid "Center right"
 msgstr ""
 
 #: build/index.js:1
-msgid "Switch slide with grab in anywhere in slide"
+msgid "Bottom left"
 msgstr ""
 
 #: build/index.js:1
-msgid "Touch Move will not work in backend"
+msgid "Bottom center"
 msgstr ""
 
 #: build/index.js:1
-msgid "Speed (s):"
+msgid "Bottom right"
 msgstr ""
 
 #: build/index.js:1
-msgid "Smaller speed value will be slide faster"
+msgid "Top left"
 msgstr ""
 
 #: build/index.js:1
-msgid "Autoplay"
+msgid "Top center"
 msgstr ""
 
 #: build/index.js:1
-msgid "Enable Autoplay"
+msgid "Top right"
 msgstr ""
 
 #: build/index.js:1
@@ -2156,16 +1864,6 @@ msgstr ""
 msgid ""
 "Unlock advanced autoplay settings (delay, reverse direction, pause on "
 "hover, stop on last slide, etc.) with Premium version."
-msgstr ""
-
-#: build/index.js:1
-msgid "Free Mode"
-msgstr ""
-
-#: build/index.js:1
-msgid ""
-"Unlock Free Mode, smooth scrolling, and sticky slide settings with Premium "
-"version."
 msgstr ""
 
 #: build/index.js:1
@@ -2187,26 +1885,6 @@ msgstr ""
 #: build/index.js:1
 msgid ""
 "Unlock Cube, Creative, Coverflow, Flip, and Cards transition effects with "
-"Premium version."
-msgstr ""
-
-#: build/index.js:1
-msgid "Keyboard Control"
-msgstr ""
-
-#: build/index.js:1
-msgid ""
-"Unlock Keyboard control to navigate slides using keyboard keys with Premium "
-"version."
-msgstr ""
-
-#: build/index.js:1
-msgid "Mousewheel"
-msgstr ""
-
-#: build/index.js:1
-msgid ""
-"Unlock Mousewheel scroll control to slide through content on scroll with "
 "Premium version."
 msgstr ""
 
@@ -2244,14 +1922,6 @@ msgstr ""
 msgid ""
 "Unlock device-specific visibility controls (Show on Tablet/Mobile) for "
 "Navigation with Premium version."
-msgstr ""
-
-#: build/index.js:1
-msgid "Slider"
-msgstr ""
-
-#: build/index.js:1
-msgid "Unlock Slider background and padding styling options with Premium version."
 msgstr ""
 
 #: build/index.js:1
@@ -2361,6 +2031,72 @@ msgid "Column Gap:"
 msgstr ""
 
 #: build/index.js:1
+msgid "Basic Options"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable Loop"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable Touch Move"
+msgstr ""
+
+#: build/index.js:1
+msgid "Switch slide with grab in anywhere in slide"
+msgstr ""
+
+#: build/index.js:1
+msgid "Touch Move will not work in backend"
+msgstr ""
+
+#: build/index.js:1
+msgid "Speed (s):"
+msgstr ""
+
+#: build/index.js:1
+msgid "Smaller speed value will be slide faster"
+msgstr ""
+
+#: build/index.js:1
+msgid "Autoplay"
+msgstr ""
+
+#: build/index.js:1
+msgid "Enable Autoplay"
+msgstr ""
+
+#: build/index.js:1
+msgid ""
+"When this is on, a font chosen in the Typography settings of a slider "
+"(title, description or button) loads from Google Fonts, in the editor and "
+"on your site. The browser of each visitor then requests the font from "
+"Google, which receives their IP address. When it is off, nothing is "
+"requested from Google and the chosen font shows only if your theme or the "
+"visitor's device has it."
+msgstr ""
+
+#: build/index.js:1
+msgid "Load Google Fonts"
+msgstr ""
+
+#: build/index.js:1
+msgid "Google Fonts are ON"
+msgstr ""
+
+#: build/index.js:1
+msgid "Google Fonts are OFF"
+msgstr ""
+
+#: build/index.js:1
+msgid "Chosen fonts load from Google"
+msgstr ""
+
+#: build/index.js:1
+msgid "Nothing is loaded from Google"
+msgstr ""
+
+#: build/index.js:1
 msgid "Feature Comparison"
 msgstr ""
 
@@ -2370,6 +2106,105 @@ msgstr ""
 
 #: build/index.js:1
 msgid "Demos"
+msgstr ""
+
+#: build/index.js:1
+msgid "Slide Through Text or Media Content"
+msgstr ""
+
+#: build/index.js:1
+msgid ""
+"Professionally showcase your carousel slider with the Content Slider Block "
+"plugin. This plugin adds a new block in the Block Editor by which you can "
+"create a professional-looking content slider!"
+msgstr ""
+
+#: build/index.js:1
+msgid "View More Changelogs"
+msgstr ""
+
+#: build/index.js:1
+msgid "See All Demos"
+msgstr ""
+
+#: build/index.js:1
+msgid "Default, Image Background"
+msgstr ""
+
+#: build/index.js:1
+msgid "Layout"
+msgstr ""
+
+#: build/index.js:1
+msgid "Custom Content Position"
+msgstr ""
+
+#: build/index.js:1
+msgid "Image Slider, Width 80%"
+msgstr ""
+
+#: build/index.js:1
+msgid "Hide Pagination-Navigation on Tablet and Mobile (Pro)"
+msgstr ""
+
+#: build/index.js:1
+msgid "Slide on Mousewheel (Pro)"
+msgstr ""
+
+#: build/index.js:1
+msgid "Effect"
+msgstr ""
+
+#: build/index.js:1
+msgid "Fade Effect"
+msgstr ""
+
+#: build/index.js:1
+msgid "Cube Effect (Pro)"
+msgstr ""
+
+#: build/index.js:1
+msgid "Creative Effect (Pro)"
+msgstr ""
+
+#: build/index.js:1
+msgid "Coverflow Effect (Pro)"
+msgstr ""
+
+#: build/index.js:1
+msgid "Flip Effect (Pro)"
+msgstr ""
+
+#: build/index.js:1
+msgid "Cards Effect (Pro)"
+msgstr ""
+
+#: build/index.js:1
+msgid "Plugin settings, including Load Google Fonts and \"Delete data on uninstall\""
+msgstr ""
+
+#: build/index.js:1
+msgid "Which users dismissed the Black Friday banner"
+msgstr ""
+
+#: build/index.js:1
+msgid "Buy Now ➜"
+msgstr ""
+
+#: build/index.js:1
+msgid "Best Value"
+msgstr ""
+
+#: build/index.js:1
+msgid "Start Now"
+msgstr ""
+
+#: build/index.js:1
+msgid "Slider"
+msgstr ""
+
+#: build/index.js:1
+msgid "Features"
 msgstr ""
 
 #: build/index.js:1
@@ -2406,208 +2241,7 @@ msgstr ""
 msgid ""
 "Select the parent block to configure layout settings in the sidebar: adjust "
 "slider height, transition effects, navigation/pagination, speed, and "
-"autoplay delay. Publish when ready."
-msgstr ""
-
-#: build/index.js:1
-msgid "Black Friday Sale: Upgrade to Content Slider Block Pro"
-msgstr ""
-
-#: build/index.js:1
-msgid ""
-"Get 45% off on Content Slider Block Pro this Black Friday!<br />Unlock 3D "
-"slider effects, slide sorting, advanced autoplay controls, and shortcodes."
-msgstr ""
-
-#: build/index.js:1
-msgid "Sortable Slides"
-msgstr ""
-
-#: build/index.js:1
-msgid "Cube, Coverflow, Flip & Cards Effects"
-msgstr ""
-
-#: build/index.js:1
-msgid "Advanced Autoplay & Interaction Controls"
-msgstr ""
-
-#: build/index.js:1
-msgid "Shortcode Integration"
-msgstr ""
-
-#: build/index.js:1
-msgid "View More Changelogs"
-msgstr ""
-
-#: build/index.js:1
-msgid "Sort your slides easily with sortable feature."
-msgstr ""
-
-#: build/index.js:1
-msgid "Add custom border styles to every slide."
-msgstr ""
-
-#: build/index.js:1
-msgid "Advanced autoplay with delay and interaction settings."
-msgstr ""
-
-#: build/index.js:1
-msgid "Stunning effects like Cube, Coverflow and Flip."
-msgstr ""
-
-#: build/index.js:1
-msgid "Enable free mode, sticky and keyboard control."
-msgstr ""
-
-#: build/index.js:1
-msgid "See All Demos"
-msgstr ""
-
-#: build/index.js:1
-msgid "Default, Image Background"
-msgstr ""
-
-#: build/index.js:1
-msgid "Layout"
-msgstr ""
-
-#: build/index.js:1
-msgid "Custom Content Position"
-msgstr ""
-
-#: build/index.js:1
-msgid "Image Slider, Width 80%"
-msgstr ""
-
-#: build/index.js:1
-msgid "Hide Pagination-Navigation on Tablet and Mobile"
-msgstr ""
-
-#: build/index.js:1
-msgid "Slide on Mousewheel"
-msgstr ""
-
-#: build/index.js:1
-msgid "Effect"
-msgstr ""
-
-#: build/index.js:1
-msgid "Fade Effect"
-msgstr ""
-
-#: build/index.js:1
-msgid "Cube Effect"
-msgstr ""
-
-#: build/index.js:1
-msgid "Creative Effect"
-msgstr ""
-
-#: build/index.js:1
-msgid "Coverflow Effect"
-msgstr ""
-
-#: build/index.js:1
-msgid "Flip Effect"
-msgstr ""
-
-#: build/index.js:1
-msgid "Cards Effect"
-msgstr ""
-
-#: build/index.js:1
-msgid "Buy Now ➜"
-msgstr ""
-
-#: build/index.js:1
-msgid ""
-"You are on the free version. Upgrade at our lowest price of the year and "
-"unlock sortable slides, 3D slider effects, advanced autoplay controls and "
-"shortcodes."
-msgstr ""
-
-#: build/index.js:1
-msgid "Cube, Coverflow, Flip and Cards effects"
-msgstr ""
-
-#: build/index.js:1
-msgid "Four more transitions on top of Slide, Fade and Creative"
-msgstr ""
-
-#: build/index.js:1
-msgid "Sortable slides"
-msgstr ""
-
-#: build/index.js:1
-msgid "Drag slides into a new order"
-msgstr ""
-
-#: build/index.js:1
-msgid "Advanced autoplay controls"
-msgstr ""
-
-#: build/index.js:1
-msgid "Delay, reverse, pause on hover and stop on the last slide"
-msgstr ""
-
-#: build/index.js:1
-msgid "Free mode with sticky slides"
-msgstr ""
-
-#: build/index.js:1
-msgid "Drag freely, then snap to the nearest slide"
-msgstr ""
-
-#: build/index.js:1
-msgid "Keyboard and mousewheel control"
-msgstr ""
-
-#: build/index.js:1
-msgid "Move through slides with arrow keys or the scroll wheel"
-msgstr ""
-
-#: build/index.js:1
-msgid "Shortcode"
-msgstr ""
-
-#: build/index.js:1
-msgid "Show any slider anywhere on your site"
-msgstr ""
-
-#: build/index.js:1
-#. %s: Last day of the sale.
-msgid "Sale ends %s. Prices are in USD."
-msgstr ""
-
-#: build/index.js:1
-msgid "Slide Through Text or Media Content"
-msgstr ""
-
-#: build/index.js:1
-msgid ""
-"Professionally showcase your carousel slider with the Content Slider Block "
-"plugin. This plugin adds a new block in the Block Editor by which you can "
-"create a professional-looking content slider!"
-msgstr ""
-
-#: build/index.js:1
-#. %s: The discount, e.g. "45%" or "up to 60%".
-msgid "Save %s"
-msgstr ""
-
-#: build/index.js:1
-#. %s: The discount, e.g. "45%" or "up to 60%".
-msgid ""
-"Get %s off on Content Slider Block Pro this Black Friday!<br />Unlock 3D "
-"slider effects, slide sorting, advanced autoplay controls, and shortcodes."
-msgstr ""
-
-#: build/index.js:1
-msgid "Start Now"
-msgstr ""
-
-#: build/index.js:1
-msgid "Features"
+"autoplay. Publish when ready."
 msgstr ""
 
 #: build/index.js:1
@@ -2620,10 +2254,6 @@ msgstr ""
 
 #: build/index.js:1
 msgid "Style"
-msgstr ""
-
-#: build/index.js:1
-msgid "Center"
 msgstr ""
 
 #: build/index.js:1
