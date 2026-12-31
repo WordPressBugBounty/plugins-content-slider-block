@@ -12,13 +12,16 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+// Outside the class check: an older copy of the SDK loaded by another plugin may already have defined the class.
+require_once __DIR__ . '/inc/Uninstall.php';
+
 if ( ! class_exists( 'BPluginsFSLite' ) ) {
 	require_once __DIR__ . '/inc/FreemiusAdmin.php';
 
 	class BPluginsFSLite {
 
 		/** SDK release. Also names the script handles, so different copies never share one. */
-		const VERSION = '2.3.2';
+		const VERSION = '2.3.5';
 
 		protected object  $config;
 		public    string  $prefix = '';
@@ -28,7 +31,7 @@ if ( ! class_exists( 'BPluginsFSLite' ) ) {
 		public function __construct( array $config = [] ) {
 			foreach ( [ '__FILE__', 'slug', 'id' ] as $key ) {
 				if ( empty( $config[ $key ] ) ) {
-					throw new \InvalidArgumentException( "Freemius Lite: '$key' is required in config." );
+					throw new \InvalidArgumentException( 'Freemius Lite: \'' . esc_html( $key ) . '\' is required in config.' );
 				}
 			}
 			$this->plugin_file = $config['__FILE__'];
@@ -43,6 +46,20 @@ if ( ! class_exists( 'BPluginsFSLite' ) ) {
 			// plugin), Freemius registered its own uninstall callback for it. Deleting the plugin later with
 			// only this SDK loaded would then end in a fatal error, so drop that callback first.
 			add_action( 'uninstall_' . plugin_basename( $this->plugin_file ), [ $this, 'drop_full_sdk_uninstall_hook' ], 9 );
+
+			// Deleting the plugin removes what the SDK stored for it. WordPress fires this action only for a
+			// plugin with a registered uninstall callback (FreemiusLiteAdmin registers one) and no uninstall.php;
+			// a plugin with an uninstall.php calls fs_lite_uninstall() there.
+			add_action( 'uninstall_' . plugin_basename( $this->plugin_file ), [ $this, 'on_uninstall' ] );
+		}
+
+		/**
+		 * Removes the plugin's opt-in data when the plugin is deleted.
+		 */
+		public function on_uninstall(): void {
+			if ( function_exists( 'fs_lite_uninstall' ) ) {
+				fs_lite_uninstall( (string) $this->config->slug );
+			}
 		}
 
 		/**
@@ -63,9 +80,11 @@ if ( ! class_exists( 'BPluginsFSLite' ) ) {
 		public function can_use_premium_code__premium_only(): bool { return $this->is_premium(); }
 		public function is__premium_only(): bool          { return $this->is_premium(); }
 
-		public function uninstall_plugin(): void {
-			deactivate_plugins( plugin_basename( $this->plugin_file ) );
-		}
+		/**
+		 * Kept for API compatibility. It does nothing: the SDK never deactivates plugins. (It used to
+		 * deactivate the plugin that first defined the shared `{prefix}_fs()` function.)
+		 */
+		public function uninstall_plugin(): void {}
 
 		/**
 		 * Kept for API compatibility with the full Freemius SDK. It does nothing: the SDK never

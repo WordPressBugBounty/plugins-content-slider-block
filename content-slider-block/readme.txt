@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, carousel slider, image slider, image carousel, content carousel
 Requires at least: 6.5
 Tested up to: 7.2
-Stable tag: 3.3.0
+Stable tag: 3.3.1
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -199,6 +199,20 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 3.3.1 - 30 Dec 2026 =
+* **Security:** The slider id is checked before it goes into the slider's styles, and colours and image links are checked in the editor too.
+* **Security:** Slider data in the page is escaped more strictly.
+* **Fix:** Open link in new tab now opens the button link in a new tab.
+* **Fix:** The block no longer breaks in the Widgets editor.
+* **Fix:** Sliders without an alignment no longer get a bare align class.
+* **Fix:** Links on the Our Plugins page open the right admin screens.
+* **Improvement:** The readme names Freemius under External services.
+* **Improvement:** All CSS classes use the plugin's own csb prefix.
+* **Improvement:** Clearer Pro notes with a new icon, also on the dashboard.
+* **Improvement:** Smaller scripts: Immer is bundled once and unused code is removed.
+* **Improvement:** New block thumbnail; the translation template lists only strings in use.
+* **Update:** Swiper 14.6.0 and Freemius Lite SDK 2.3.5; the readme lists current library versions.
+
 = 3.3.0 - 20 Dec 2026 =
 * **New:** Settings page with Load Google Fonts and Delete data on uninstall, both off by default.
 * **Security:** Updated Swiper to 14.5.0 (CVE-2026-27212).
@@ -241,10 +255,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 * Update SDK.
 
 = 3.1.6 - 2 Nov 2024 =
-* Fix ShortCode Issue
+* Fix ShortCode Issue (Pro)
 
 = 3.1.5 - 30 Oct 2024 =
-* Sortable
+* Sortable slides (Pro)
 
 = 3.1.4 - 31 Jan 2024 =
 * Performance improvement
@@ -318,18 +332,18 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Source Code ==
 
-The JavaScript and CSS in the `build` folder are compiled. Their human-readable source (the `src` folder) and the build tools (`package.json`, `webpack.config.js` and `babel.config.js`) are public on GitHub:
+The JavaScript and CSS in the `build` folder are compiled. Their human-readable source (the `src` folder) and the build tools (`package.json`, `package-lock.json`, `webpack.config.js` and `babel.config.js`) are public on GitHub:
 
 * **Plugin source code:** [https://github.com/bPlugins/content-slider-block-wp](https://github.com/bPlugins/content-slider-block-wp)
 * **Source of each release:** every release from 3.3.0 on has a [tag](https://github.com/bPlugins/content-slider-block-wp/tags) named after its version number. The tag that matches the Stable tag above holds the exact source of this version.
-* **Shared components that `src` imports:** [github.com/bPlugins/bpl-tools](https://github.com/bPlugins/bpl-tools), version [3.0.0](https://github.com/bPlugins/bpl-tools/tree/v3.0.0)
-* **Usage-tracking opt-in (`vendor/freemius-lite`):** the Freemius Lite SDK, [github.com/bPlugins/freemius-lite-sdk](https://github.com/bPlugins/freemius-lite-sdk), version [2.3.2](https://github.com/bPlugins/freemius-lite-sdk/tree/v2.3.2). Its `src` folder holds the source of `vendor/freemius-lite/build`.
+* **Shared components that `src` imports:** [github.com/bPlugins/bpl-tools](https://github.com/bPlugins/bpl-tools), version [3.2.1](https://github.com/bPlugins/bpl-tools/tree/v3.2.1)
+* **Usage-tracking opt-in (`vendor/freemius-lite`):** the Freemius Lite SDK, [github.com/bPlugins/freemius-lite-sdk](https://github.com/bPlugins/freemius-lite-sdk), version [2.3.5](https://github.com/bPlugins/freemius-lite-sdk/tree/v2.3.5). Its `src` folder holds the source of `vendor/freemius-lite/build`.
 
 To build it yourself, with Node.js 20.19 or later:
 
 1. Download or clone both repositories above, at the tag of this version for the plugin and the named version for `bpl-tools`, and put the `content-slider-block` and `bpl-tools` folders side by side in the same parent folder.
-2. In `bpl-tools`, run `npm install --legacy-peer-deps`.
-3. In `content-slider-block`, run `npm install`, then `npm run build`.
+2. In `bpl-tools`, run `npm ci --legacy-peer-deps`.
+3. In `content-slider-block`, run `npm ci --legacy-peer-deps`, then `npm run build`.
 4. The compiled files are written to `build`.
 
 You can also report bugs and contribute on GitHub.
@@ -340,13 +354,23 @@ You can also report bugs and contribute on GitHub.
 This plugin can connect to the services below. Each one is contacted only after the action described for it, and none of them is contacted when the plugin is simply installed and active.
 
 = Usage tracking (Freemius Lite: wp.freemius.com and api.bplugins.com) =
-Optional and off by default. After activation an administrator sees an opt-in screen; nothing about your site is sent if they click **Skip**. They can opt out later from the plugin's row on the Plugins screen.
+Optional and off by default. After activation an administrator sees an opt-in screen; nothing about your site is sent if they click **Skip**. They can change the tracking permissions or opt out later from the plugin's row on the Plugins screen.
 
-* **When:** Only after an administrator clicks **Allow & Continue** on the opt-in screen. Their browser then sends the opt-in to wp.freemius.com. From then on your web server contacts api.bplugins.com (which passes it on to Freemius, the service bPlugins sells the Pro plugin through): once right after the opt-in, to load the Freemius account that was just created; each time the plugin is activated or deactivated; and when an administrator changes the tracking permissions or opts out from the plugin's row on the Plugins screen.
-* **Data sent:** With the opt-in: the administrator's first and last name and email address, the site's name, site address and admin address, the WordPress, PHP, plugin and SDK versions, an anonymous ID for the site, and whether they allowed marketing emails. Right after the opt-in: the Freemius user ID and its access keys; the account details that come back are stored in the site's database. With each activation: the site address, name and language, the WordPress, PHP, plugin and SDK versions, and the anonymous ID. With each deactivation: the anonymous ID, the site address and the SDK version. With a permissions change or opt-out: the new choices, the site address and the SDK version. Each activation, deactivation, permissions change and opt-out also carries the site's Freemius install ID and its access keys, which identify the site to the service.
+* **When:** Only after an administrator clicks **Allow & Continue** on the opt-in screen. Their browser then sends the opt-in to wp.freemius.com. From then on your web server contacts api.bplugins.com (which passes it on to Freemius, the service bPlugins sells the Pro plugin through): once right after the opt-in, to load the Freemius account that was just created; each time the plugin is activated or deactivated, while sharing diagnostic info is allowed; and when an administrator changes the tracking permissions or opts out from the plugin's row on the Plugins screen.
+* **Data sent:** With the opt-in: the administrator's first and last name and email address; the site's name, address and language; the WordPress, PHP, plugin and SDK versions; the plugin's slug, Freemius ID and public key; whether the plugin is the premium version and active, and whether the site runs on localhost; an anonymous ID for the site; the address in the site's admin that Freemius sends the administrator back to; and two permission choices: diagnostic info allowed, list of plugins and themes not allowed (that list is never sent). Right after the opt-in: the Freemius user ID and its access keys; the account details that come back are stored in the site's database. With each activation: the site address, name and language, the WordPress, PHP, plugin and SDK versions, and the anonymous ID. With each deactivation: the anonymous ID, the site address and the SDK version. With a permissions change or opt-out: the new choice, the site address and the SDK version. Each activation, deactivation, permissions change and opt-out also carries the site's Freemius install ID and its access keys, which identify the site to the service.
+* **Opting out:** Opting out takes effect on your site at once, even if api.bplugins.com cannot be reached. Once sharing diagnostic info is off, activations and deactivations are no longer reported.
+* **Deleting the plugin:** removes the opt-in data the plugin stored on your site and sends nothing.
 * **Opt-in screen:** it uses only images bundled with the plugin, so opening it contacts no other site.
 * **Terms of service:** https://bplugins.com/terms-of-service/ and https://freemius.com/terms/
 * **Privacy policy:** https://bplugins.com/privacy-policy/ and https://freemius.com/privacy/
+
+= Freemius (api.freemius.com), when another plugin loaded the full Freemius SDK =
+Freemius Lite hands over to the full Freemius SDK when another active plugin on the site has already loaded it. The opt-in screen, the usage tracking and the opt-out described above then run through that SDK, which contacts Freemius directly at api.freemius.com instead of api.bplugins.com.
+
+* **When:** Under the same rules as above: only after an administrator clicks **Allow & Continue**, and nothing if they click **Skip**. The full SDK also shows a short feedback form when the plugin is deactivated; what is chosen or typed in it is sent only if the administrator submits it.
+* **Data sent:** The same data as above, and the deactivation reason if the feedback form is submitted.
+* **Terms of service:** https://freemius.com/terms/
+* **Privacy policy:** https://freemius.com/privacy/
 
 = Google Fonts (fonts.googleapis.com and fonts.gstatic.com) =
 Off by default. Fonts load from Google only after an administrator turns on **Load Google Fonts** on the Settings page of the plugin's dashboard (Tools > Content Slider > Settings), and only for a slider that has a font chosen in its title, description or button Typography settings. While it is off, nothing is requested from Google and a chosen font shows only if your theme or the visitor's device has it.
@@ -384,25 +408,20 @@ This plugin bundles the following third-party JavaScript/PHP libraries.
 * **Source:** https://swiperjs.com/
 * **GitHub:** https://github.com/nolimits4web/swiper
 * **License:** MIT – [https://github.com/nolimits4web/swiper/blob/master/LICENSE](https://github.com/nolimits4web/swiper/blob/master/LICENSE)
+* **Version:** 14.6.0
 * **Purpose:** Touch slider that powers the slider on the front end and in the editor.
 
 = React Router =
-* **Version:** react-router-dom 7.18.7
+* **Version:** react-router-dom 7.18.8
 * **GitHub:** https://github.com/remix-run/react-router
 * **License:** MIT – [https://github.com/remix-run/react-router/blob/main/LICENSE.md](https://github.com/remix-run/react-router/blob/main/LICENSE.md)
 * **Purpose:** Routes between the tabs of the plugin's admin dashboard.
 
 = Immer =
-* **Version:** 11.2.14
+* **Version:** 11.2.26
 * **GitHub:** https://github.com/immerjs/immer
 * **License:** MIT – [https://github.com/immerjs/immer/blob/main/LICENSE](https://github.com/immerjs/immer/blob/main/LICENSE)
 * **Purpose:** Immutable updates of the slide settings in the block editor.
-
-= dnd-kit =
-* **Version:** @dnd-kit/core 6.3.1, @dnd-kit/sortable 10.0.0, @dnd-kit/utilities 3.2.2
-* **GitHub:** https://github.com/clauderic/dnd-kit
-* **License:** MIT – [https://github.com/clauderic/dnd-kit/blob/master/LICENSE](https://github.com/clauderic/dnd-kit/blob/master/LICENSE)
-* **Purpose:** Drag-and-drop list of slides in the block editor (through bpl-tools).
 
 = Freemius Lite SDK =
 * **Source:** [https://bplugins.com/](https://bplugins.com/)

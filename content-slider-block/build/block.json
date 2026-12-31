@@ -4,7 +4,7 @@
   "name": "csb/content-slider-block",
   "title": "Content Slider",
   "description": "Display slider in a beautiful way.",
-  "version": "3.3.0",
+  "version": "3.3.1",
   "category": "CSBlock",
   "keywords": [
     "carousel slider",
@@ -14,8 +14,7 @@
   "textdomain": "content-slider-block",
   "attributes": {
     "align": {
-      "type": "string",
-      "default": ""
+      "type": "string"
     },
     "slides": {
       "type": "array",
